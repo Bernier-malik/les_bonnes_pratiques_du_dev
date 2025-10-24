@@ -14,8 +14,16 @@
 .statBare {
     display: flex;
     align-self: center;
+    justify-content: space-between;
+}
+.statBare__evaluation{
+    line-height:40px ;
 }
 
 .statBare__evaluation__notation {
     line-height:5px ;
+}
+
+.notice__section__top{
+    display: flex;
 }
